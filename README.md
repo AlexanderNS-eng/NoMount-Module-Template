@@ -1,7 +1,7 @@
 # NoMount-Module-Template
 Modify System Files Without Touching Them.
 
-> **IMPORTANT:** Delete this `README.md` (or `README.txt`) file from your module folder before rebooting to avoid any issues.
+> **IMPORTANT:** Delete this `README.md` (or `README.txt`) file from your module folder before rebooting to avoid any issues. View details about the ZIP files here: [ZIP Info](./zip-info.md)
 
 # NoMount System Modification Template
 
