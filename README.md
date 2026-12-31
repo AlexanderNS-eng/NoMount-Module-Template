@@ -46,6 +46,8 @@ Compatibility
 • Tested ROM environment: LineageOS 21 TD GSI ROM by Andy Yan with ext4 shared blocks enabled (even with practically no usable space left on /system—only ~16.28 MB free and unable to mount read-write).
 • Confirmed working example: Replacing system fonts with Google Sans Flex (overriding Roboto-Regular.ttf and RobotoFlex-Regular.ttf) using NoMount.
 Notes & Permissions
+
 • Free to use: You can use, customize, or remake this template to create any modules you want—no credit or attribution required.
 • Always double-check file names, folder paths, and permissions before rebooting.
+
 Created by AlexanderNS-eng on 31 Dec 2026 and released on 1 Jan 2027
