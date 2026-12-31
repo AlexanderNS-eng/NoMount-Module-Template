@@ -48,4 +48,4 @@ Compatibility
 Notes & Permissions
 • Free to use: You can use, customize, or remake this template to create any modules you want—no credit or attribution required.
 • Always double-check file names, folder paths, and permissions before rebooting.
-Created by AlexanderNS-eng
+Created by AlexanderNS-eng on 31 Dec 2026 and released on 1 Jan 2027
